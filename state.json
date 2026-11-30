@@ -321,6 +321,13 @@
       "few_left_time": "-",
       "sold_out_time": "12:38",
       "message": "在2026年11月29日，星期日，Jungle Bus 票在12:38賣完"
+    },
+    {
+      "date": "2026-11-30",
+      "weekday": "星期一",
+      "few_left_time": "-",
+      "sold_out_time": "13:06",
+      "message": "在2026年11月30日，星期一，Jungle Bus 票在13:06賣完"
     }
   ]
 }
