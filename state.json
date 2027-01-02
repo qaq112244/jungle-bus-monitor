@@ -538,6 +538,13 @@
       "few_left_time": "-",
       "sold_out_time": "-",
       "message": ""
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "星期六",
+      "few_left_time": "-",
+      "sold_out_time": "12:17",
+      "message": "在2027年1月2日，星期六，Jungle Bus 票在12:17賣完"
     }
   ]
 }
